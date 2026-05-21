@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Collins Lead Generation Company in Waterloo, Ontario. Book a free grant assessment for your nonprofit or small business in the GTA or Golden Horseshoe." />
+  <title>Contact &amp; Book a Consultation | Collins Lead Generation Company</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <div class="brand-icon">🏆</div>
+        <span>Collins Lead Generation<span class="brand-sub">Grant Specialists · Waterloo, ON</span></span>
+      </a>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="blog.html">Resources</a></li>
+        <li><a href="contact.html" class="btn btn-primary nav-cta">Get Free Assessment</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="container">
+      <span class="overline">Get In Touch</span>
+      <h1>Book Your Free Grant Assessment</h1>
+      <p>Tell us about your organization. We'll identify the grant programs you qualify for and explain how we can help — no obligation, no pressure.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Form -->
+        <div class="contact-form-wrap">
+          <h2 style="margin-bottom:8px;">Let's Talk About Your Funding</h2>
+          <p style="margin-bottom:28px;">Fill out the form below and one of our grant specialists will be in touch within one business day.</p>
+
+          <form data-form="contact" action="/" method="POST" name="contact" data-netlify="true">
+            <input type="hidden" name="form-name" value="contact" />
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="c-first">First Name *</label>
+                <input type="text" id="c-first" name="first_name" placeholder="Jane" required />
+              </div>
+              <div class="form-group">
+                <label for="c-last">Last Name *</label>
+                <input type="text" id="c-last" name="last_name" placeholder="Smith" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="c-email">Email Address *</label>
+              <input type="email" id="c-email" name="email" placeholder="jane@yourorganization.ca" required />
+            </div>
+
+            <div class="form-group">
+              <label for="c-phone">Phone Number</label>
+              <input type="tel" id="c-phone" name="phone" placeholder="(416) 555-0100" />
+            </div>
+
+            <div class="form-group">
+              <label for="c-org">Organization Name *</label>
+              <input type="text" id="c-org" name="organization" placeholder="Your Organization" required />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="c-type">Organization Type *</label>
+                <select id="c-type" name="org_type" required>
+                  <option value="">Select one…</option>
+                  <option>Registered Nonprofit</option>
+                  <option>Registered Charity</option>
+                  <option>Small Business</option>
+                  <option>Social Enterprise</option>
+                  <option>Co-operative</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="c-region">Your Region *</label>
+                <select id="c-region" name="region" required>
+                  <option value="">Select one…</option>
+                  <option>Toronto</option>
+                  <option>Mississauga / Peel Region</option>
+                  <option>Brampton</option>
+                  <option>Hamilton</option>
+                  <option>Waterloo Region (Kitchener / Waterloo / Cambridge)</option>
+                  <option>Guelph / Wellington County</option>
+                  <option>Niagara Region</option>
+                  <option>Burlington / Halton Region</option>
+                  <option>Oakville / Milton</option>
+                  <option>York Region (Vaughan / Markham / Richmond Hill)</option>
+                  <option>Other Golden Horseshoe</option>
+                  <option>Other Ontario</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="c-budget">Annual Operating Budget</label>
+              <select id="c-budget" name="budget">
+                <option value="">Select a range…</option>
+                <option>Under $100K</option>
+                <option>$100K – $250K</option>
+                <option>$250K – $500K</option>
+                <option>$500K – $1M</option>
+                <option>$1M – $5M</option>
+                <option>Over $5M</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="c-service">What are you most interested in?</label>
+              <select id="c-service" name="service_interest">
+                <option value="">Select one…</option>
+                <option>Grant Discovery — find what I qualify for</option>
+                <option>Application Writing — help with a specific application</option>
+                <option>Funding Strategy — multi-year plan</option>
+                <option>Reporting &amp; Compliance Support</option>
+                <option>Grant Readiness Training</option>
+                <option>Not sure — I just want advice</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="c-message">Tell us about your organization and funding goals</label>
+              <textarea id="c-message" name="message" placeholder="What does your organization do? What would you like to fund? Have you applied for grants before? Any deadlines we should know about?"></textarea>
+            </div>
+
+            <!-- Netlify honeypot for spam prevention -->
+            <p style="display:none;"><label>Don't fill this out: <input name="bot-field" /></label></p>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:14px 28px;font-size:1rem;">
+              Send My Request →
+            </button>
+            <p style="font-size:0.8rem;color:var(--grey-600);text-align:center;margin-top:12px;">We respond within one business day. No spam, ever.</p>
+          </form>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="contact-sidebar">
+          <div class="info-block">
+            <h3>Contact Information</h3>
+            <div class="info-item">
+              <div class="info-icon">📞</div>
+              <div class="info-text">
+                <strong>Phone</strong>
+                <span><a href="tel:+15191234567">(519) 123-4567</a></span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">✉️</div>
+              <div class="info-text">
+                <strong>Email</strong>
+                <span><a href="mailto:info@collinsleadgen.ca">info@collinsleadgen.ca</a></span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">📍</div>
+              <div class="info-text">
+                <strong>Office</strong>
+                <span>Waterloo, Ontario, Canada</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">🕐</div>
+              <div class="info-text">
+                <strong>Office Hours</strong>
+                <span>Monday – Friday, 9am – 5pm EST</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <h3>What to Expect</h3>
+            <div class="card" style="padding:24px;box-shadow:none;border:1.5px solid var(--grey-300);">
+              <div style="display:flex;flex-direction:column;gap:16px;">
+                <div style="display:flex;gap:12px;align-items:flex-start;">
+                  <div style="color:var(--blue-500);font-weight:800;font-size:1.1rem;min-width:24px;">1</div>
+                  <div>
+                    <strong style="font-size:0.88rem;color:var(--grey-800);">We review your submission</strong>
+                    <p style="font-size:0.83rem;margin:0;">Within one business day, a grant specialist reviews your organization details.</p>
+                  </div>
+                </div>
+                <div style="display:flex;gap:12px;align-items:flex-start;">
+                  <div style="color:var(--blue-500);font-weight:800;font-size:1.1rem;min-width:24px;">2</div>
+                  <div>
+                    <strong style="font-size:0.88rem;color:var(--grey-800);">Free 30-min discovery call</strong>
+                    <p style="font-size:0.83rem;margin:0;">We schedule a call to understand your goals and walk you through initial opportunities.</p>
+                  </div>
+                </div>
+                <div style="display:flex;gap:12px;align-items:flex-start;">
+                  <div style="color:var(--blue-500);font-weight:800;font-size:1.1rem;min-width:24px;">3</div>
+                  <div>
+                    <strong style="font-size:0.88rem;color:var(--grey-800);">Custom proposal</strong>
+                    <p style="font-size:0.83rem;margin:0;">We send a clear, no-obligation proposal outlining how we'd work together.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <h3>We Serve Organizations Across:</h3>
+            <p style="font-size:0.88rem;">Toronto · Mississauga · Brampton · Vaughan · Markham · Richmond Hill · Hamilton · Burlington · Oakville · Waterloo · Kitchener · Cambridge · Guelph · St. Catharines · Niagara Falls · Brantford · and beyond.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="overline">FAQ</span>
+        <h2>Common Questions</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Is the initial consultation really free?</h3>
+          <p>Absolutely. Our 30-minute discovery call is 100% free and no-obligation. We want to understand your situation before recommending anything — and you'll leave with useful information regardless of whether we work together.</p>
+        </div>
+        <div class="card">
+          <h3>What kinds of organizations do you work with?</h3>
+          <p>Registered nonprofits, charities, social enterprises, co-operatives, and small businesses across the GTA and Golden Horseshoe. If you're based in Ontario and looking for government funding, we can likely help.</p>
+        </div>
+        <div class="card">
+          <h3>How quickly can you turn around an application?</h3>
+          <p>It depends on the complexity of the grant, but most applications take 2–4 weeks from kickoff to submission. If you have a tight deadline, tell us upfront and we'll assess whether we can meet it.</p>
+        </div>
+        <div class="card">
+          <h3>Do you guarantee funding success?</h3>
+          <p>No reputable firm can guarantee grant approvals — those decisions rest with the funders. What we do guarantee is the highest-quality applications possible, backed by an 85% success rate on completed submissions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><span class="brand-name">🏆 Collins Lead Generation Company</span><p>Helping nonprofits and small businesses across Ontario's GTA and Golden Horseshoe unlock government grants and secure sustainable funding.</p><p style="margin-top:14px;">📍 Waterloo, Ontario &nbsp;·&nbsp; Est. 2018</p></div>
+        <div><h4>Services</h4><ul><li><a href="services.html#discovery">Grant Discovery</a></li><li><a href="services.html#applications">Application Support</a></li><li><a href="services.html#strategy">Funding Strategy</a></li><li><a href="services.html#reporting">Reporting &amp; Compliance</a></li><li><a href="services.html#training">Grant Training</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="testimonials.html">Testimonials</a></li><li><a href="blog.html">Resources</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li><a href="tel:+15191234567">📞 (519) 123-4567</a></li><li><a href="mailto:info@collinsleadgen.ca">✉️ info@collinsleadgen.ca</a></li><li><a href="contact.html">📅 Book a Call</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Collins Lead Generation Company. All rights reserved.</span><span>Waterloo, Ontario · GTA &amp; Golden Horseshoe Grant Specialists</span></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
